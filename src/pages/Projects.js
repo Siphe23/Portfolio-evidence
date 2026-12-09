@@ -10,16 +10,45 @@ function Projects() {
       category: 'UI Challenges',
       projects: [
         { name: 'Scan code', github: 'https://github.com/Siphe23/Scan-bar-code.git', deployed: 'https://scan-bar-code.vercel.app' },
-        { name: 'Intro Section with Dropdown Navigation', github: 'https://github.com/Siphe23/intro-dropdown', deployed: 'https://siphe23.github.io/intro-dropdown' },
       ],
+    },
+    
+
+{
+  category: 'Web Development Projects',
+  projects: [
+    {
+      name: 'OIBSIP - Web Calculator',
+      language: 'HTML/CSS/JS',
+      github: 'https://github.com/Siphe23/OIBSIP',
+      deployed: 'https://oibsipcalculator-hyv4s4y4x-nasiphis-projects-f287cdf3.vercel.app/'
     },
     {
-      category: 'Web Development',
-      projects: [
-        { name: 'OIBSIP', language: 'HTML/CSS/JS', github: 'https://github.com/Siphe23/OIBSIP', deployed: 'https://siphe23.github.io/OIBSIP' },
-        { name: 'EARCO', language: 'CSS', github: 'https://github.com/Siphe23/EARCO', deployed: 'https://earco.vercel.app/' },
-      ],
+      name: 'OIBSIP - Login Authentication',
+      language: 'HTML/CSS/JS',
+      github: 'https://github.com/Siphe23/OIBSIP',
+      deployed: 'https://oibsip-login-auth-h7rz1g9a2-nasiphis-projects-f287cdf3.vercel.app/login.html'
     },
+    {
+      name: 'OIBSIP - To-Do App',
+      language: 'HTML/CSS/JS',
+      github: 'https://github.com/Siphe23/OIBSIP',
+      deployed: 'https://oibsip-todoapp.vercel.app/'
+    },
+    {
+      name: 'OIBSIP - Tribute Page',
+      language: 'HTML/CSS/JS',
+      github: 'https://github.com/Siphe23/OIBSIP',
+      deployed: 'https://oibsip-tributepage-eosin.vercel.app/'
+    },
+    {
+      name: 'EARCO',
+      language: 'CSS',
+      github: 'https://github.com/Siphe23/EARCO',
+      deployed: 'https://earco.vercel.app/'
+    },
+  ],
+},
     {
       category: 'JavaScript Projects',
       projects: [
@@ -29,8 +58,8 @@ function Projects() {
     {
       category: 'React.js',
       projects: [
-        { name: 'weather-app', language: 'React JS', github: 'https://github.com/Siphe23/weather-app', deployed: 'https://weather-app-beta-gray.vercel.app/' },
-        { name: 'SafeSpaceSA', language: 'React JS', github: 'https://github.com/Siphe23/SafeSpaceSA', deployed: 'https://siphe23.github.io/SafeSpaceSA' },
+        { name: 'Khathalela Health', language: 'React JS', github: 'https://github.com/Siphe23/Khathalela-Health.git', deployed: 'https://khathalela-health.vercel.app/' },
+        { name: 'Pause-App', language: 'React JS', note:'Collaboration',github: 'https://github.com/Siphe23/Pause-app.git', deployed: 'https://pause-app-sandy.vercel.app/' },
         { name: 'Aktive60-web', language: 'JavaScript', note: 'Collaboration', github: 'https://github.com/Siphe23/Aktive60-web', deployed: 'https://siphe23.github.io/Aktive60-web' },
       ],
     },
@@ -38,10 +67,7 @@ function Projects() {
       category: 'React Native',
       projects: [
         { name: 'RideApp', language: 'React Native', github: 'https://github.com/Siphe23/RideApp', deployed: 'https://siphe23.github.io/RideApp' },
-        { name: 'AudioRecordingApp-Native', language: 'React Native', github: 'https://github.com/Siphe23/AudioRecordingApp-Native', deployed: 'https://siphe23.github.io/AudioRecordingApp-Native' },
-        { name: 'Birthday-react-native', language: 'React Native', github: 'https://github.com/Siphe23/Birthday-react-native', deployed: 'https://siphe23.github.io/Birthday-react-native' },
-        { name: 'synthstage-ai', language: 'React Native', github: 'https://github.com/Siphe23/synthstage-ai', deployed: 'https://siphe23.github.io/synthstage-ai' },
-        { name: 'GLOUDGLOBEAI', language: 'React Native', github: 'https://github.com/Siphe23/GLOUDGLOBEAI', deployed: 'https://siphe23.github.io/GLOUDGLOBEAI' },
+  
         { name: 'Voice Login App', language: 'React Native', github: 'https://github.com/Siphe23/VoiceLoginApp', deployed: 'https://siphe23.github.io/VoiceLoginApp' },
       ],
     },
@@ -93,7 +119,7 @@ function Projects() {
                     {project.language}
                   </span>
                 )}
-
+ 
                 <div className="project-links">
                   <a href={project.github} target="_blank" rel="noopener noreferrer" className="link-icon">
                     <FaGithub /> Code
